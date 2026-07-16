@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Link Saver",
+    "version": "1.0.0",
+    "description": "Save the current tab and copy all saved links later.",
+    "action": {
+        "default_popup": "extension.html"
+    },
+    "permissions": [
+        "storage",
+        "tabs"
+    ]
+}
