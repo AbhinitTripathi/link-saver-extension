@@ -17,13 +17,14 @@ A Chrome extension that lets me save the current tab with one click during a cla
 Open a terminal and run:
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/<YOUR_REPOSITORY>.git
+git clone https://github.com/AbhinitTripathi/link-saver-extension
+git
 ```
 
 Move into the project directory:
 
 ```bash
-cd <YOUR_REPOSITORY>
+cd link-saver-extension
 ```
 
 ---
