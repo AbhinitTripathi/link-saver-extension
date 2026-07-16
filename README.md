@@ -18,7 +18,6 @@ Open a terminal and run:
 
 ```bash
 git clone https://github.com/AbhinitTripathi/link-saver-extension
-git
 ```
 
 Move into the project directory:
