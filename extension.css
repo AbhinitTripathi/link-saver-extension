@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Popup Body */
+body {
+    width: 350px;
+    min-height: 250px;
+
+    padding: 16px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #222;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 16px;
+    color: #1f2937;
+}
+
+/* Container for links */
+#links-container {
+    list-style: none;
+
+    max-height: 180px;
+    overflow-y: auto;
+
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+
+    background: white;
+
+    margin-bottom: 16px;
+}
+
+/* Individual link */
+#links-container li {
+    padding: 10px 12px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    cursor: pointer;
+}
+
+#links-container li:last-child {
+    border-bottom: none;
+}
+
+#links-container li:hover {
+    background-color: #f3f4f6;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Common Button Styling */
+.buttons button {
+    flex: 1;
+
+    padding: 10px;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* Copy Button */
+#copy-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+#copy-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Clear Button */
+#clear-btn {
+    background-color: #ef4444;
+    color: white;
+}
+
+#clear-btn:hover {
+    background-color: #dc2626;
+}
