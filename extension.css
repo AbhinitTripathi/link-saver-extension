@@ -9,7 +9,6 @@
 body {
     width: 350px;
     min-height: 250px;
-
     padding: 16px;
 
     font-family: Arial, Helvetica, sans-serif;
@@ -24,32 +23,29 @@ h2 {
     color: #1f2937;
 }
 
-/* Container for links */
+/* Links Container */
 #links-container {
     list-style: none;
 
     max-height: 180px;
     overflow-y: auto;
 
+    margin-bottom: 16px;
+
+    background: #fff;
     border: 1px solid #d1d5db;
     border-radius: 8px;
-
-    background: white;
-
-    margin-bottom: 16px;
 }
 
-/* Individual link */
+/* Individual Link */
 #links-container li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
     padding: 10px 12px;
-
     border-bottom: 1px solid #e5e7eb;
-
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-
-    cursor: pointer;
 }
 
 #links-container li:last-child {
@@ -60,7 +56,17 @@ h2 {
     background-color: #f3f4f6;
 }
 
-/* Buttons */
+#links-container span {
+    flex: 1;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+#links-container span::-webkit-scrollbar {
+    height: 0px;
+}
+
+/* Button Container */
 .buttons {
     display: flex;
     gap: 10px;
@@ -69,7 +75,6 @@ h2 {
 /* Common Button Styling */
 .buttons button {
     flex: 1;
-
     padding: 10px;
 
     border: none;
@@ -79,8 +84,32 @@ h2 {
     font-weight: 600;
 
     cursor: pointer;
-
     transition: 0.2s;
+}
+
+/* Delete Button */
+.delete-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 4px;
+    background: transparent;
+
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: rgba(169, 32, 32, 0.1);
+}
+
+.delete-btn svg {
+    width: 14px;
+    height: 14px;
+    pointer-events: none;
 }
 
 /* Save Button */
@@ -93,7 +122,7 @@ h2 {
     border-radius: 6px;
 
     background: #16a34a;
-    color: white;
+    color: #fff;
 
     font-weight: bold;
     cursor: pointer;
@@ -105,20 +134,20 @@ h2 {
 
 /* Copy Button */
 #copy-btn {
-    background-color: #2563eb;
-    color: white;
+    background: #2563eb;
+    color: #fff;
 }
 
 #copy-btn:hover {
-    background-color: #1d4ed8;
+    background: #1d4ed8;
 }
 
 /* Clear Button */
 #clear-btn {
-    background-color: #ef4444;
-    color: white;
+    background: #ef4444;
+    color: #fff;
 }
 
 #clear-btn:hover {
-    background-color: #dc2626;
+    background: #dc2626;
 }
